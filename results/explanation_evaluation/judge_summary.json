@@ -1,0 +1,20 @@
+{
+    "mode": "full",
+    "evaluation_method": "LLM-as-a-Judge",
+    "judge_model": "qwen3:4b",
+    "selected_explanations": 100,
+    "valid_evaluations": 100,
+    "failed_evaluations": 0,
+    "reused_evaluations": 5,
+    "new_evaluations": 95,
+    "mean_relevance_score": 2.65,
+    "supported_claims": 142,
+    "unsupported_claims": 88,
+    "contradicted_claims": 0,
+    "total_claims": 230,
+    "faithfulness": 0.6173913043478261,
+    "hallucination_rate": 0.3826086956521739,
+    "total_llm_requests_for_selected": 100,
+    "mean_judge_latency_ms": 4798.9540199999465,
+    "elapsed_run_seconds": 455.70330160000594
+}

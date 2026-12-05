@@ -1,0 +1,92 @@
+project:
+  name: ecommerce-llm-recommender
+  random_seed: 42
+
+dataset:
+  name: Amazon Reviews 2023
+  category: Musical_Instruments
+  raw_dir: data/raw
+  processed_dir: data/processed
+
+preprocessing:
+  min_user_interactions: 5
+  min_product_interactions: 5
+  positive_rating_threshold: 4
+
+split:
+  strategy: global_temporal
+  train_ratio: 0.70
+  validation_ratio: 0.10
+  test_ratio: 0.20
+
+als:
+  factors: 64
+  iterations: 30
+  regularization: 0.05
+  alpha: 10
+  use_gpu: false
+
+recommendation:
+  candidate_count: 20
+  final_count: 10
+  llm_weight: 0.5
+
+llm:
+  provider: ollama
+  model: "qwen2.5:3b"
+  base_url: "http://localhost:11434"
+  temperature: 0.0
+  num_ctx: 16384
+  num_predict: 4096
+  timeout_seconds: 300
+  max_retries: 1
+
+  max_history_items: 15
+  max_positive_items: 10
+  max_negative_items: 3
+  max_neutral_items: 2
+
+  max_review_chars: 300
+  max_review_title_chars: 100
+  max_product_title_chars: 180
+  max_category_preferences: 5
+
+  max_candidate_features: 4
+  max_feature_chars: 150
+  max_description_chars: 250
+  max_store_chars: 100
+
+  scoring_model: "qwen2.5:3b"
+  explanation_model: "qwen2.5:7b"
+  scoring_num_ctx: 8192
+  scoring_num_predict: 512
+  explanation_num_ctx: 8192
+  evidence_num_predict: 128
+  explanation_num_predict: 128
+  max_explanation_words: 40
+  keep_alive: "10m"
+
+evaluation:
+  k_values: [5, 10]
+  pilot_users: 10
+  max_test_users: 100
+  manual_explanation_samples: 100
+  validation_tuning_users: 100
+  llm_weights: [ 0.0, 0.25, 0.5, 0.75, 1.0 ]
+  llm_weight_values: [ 0.0, 0.25, 0.5, 0.75, 1.0 ]
+  llm_weight_selection_metric: "ndcg@10"
+
+temporal_policy:
+  profile_history: "train_only"
+  include_review_text: false
+  include_review_title: false
+
+explanation_judge:
+  model: "qwen3:4b"
+  temperature: 0.0
+  num_ctx: 16384
+  num_predict: 1536
+  timeout_seconds: 300
+  max_retries: 1
+  pilot_samples: 5
+  keep_alive: "10m"

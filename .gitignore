@@ -1,0 +1,43 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+
+# Trained models
+models/*.npz
+models/*.pkl
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Archived experiments and deprecated implementations
+/archive/
+
+# Temporary project inspection files
+project_structure.txt
+project_dependencies.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db

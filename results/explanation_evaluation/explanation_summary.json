@@ -1,0 +1,22 @@
+{
+    "evaluated_explanations": 100,
+    "mean_relevance_score": 2.65,
+    "median_relevance_score": 2.0,
+    "relevance_distribution": {
+        "1": 0,
+        "2": 54,
+        "3": 27,
+        "4": 19,
+        "5": 0
+    },
+    "supported_claims": 142,
+    "unsupported_claims": 88,
+    "total_claims": 230,
+    "faithfulness_micro": 0.6173913043478261,
+    "hallucination_rate_micro": 0.3826086956521739,
+    "faithfulness_macro": 0.5058333333333332,
+    "hallucination_rate_macro": 0.49416666666666664,
+    "explanations_with_hallucinations": 67,
+    "explanation_hallucination_rate": 0.67,
+    "explanations_without_verifiable_claims": 0
+}

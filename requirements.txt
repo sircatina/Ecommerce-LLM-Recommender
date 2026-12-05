@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+pyarrow
+duckdb
+scikit-learn
+implicit
+threadpoolctl
+requests
+jsonschema
+pyyaml
+matplotlib
+seaborn
+streamlit
+tqdm
+pytest

@@ -1,0 +1,4 @@
+.block-container {max-width: 1080px; padding-top: 2.5rem; padding-bottom: 3rem;}
+[data-testid="stSidebar"] {border-right: 1px solid rgba(128,128,128,.18);}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius: 12px;}
+[data-testid="stImage"] img {max-height: 135px; object-fit: contain;}

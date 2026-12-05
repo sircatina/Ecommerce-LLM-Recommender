@@ -1,0 +1,24 @@
+{
+    "model": "Implicit ALS",
+    "configuration": {
+        "factors": 64,
+        "iterations": 30,
+        "regularization": 0.05,
+        "alpha": 20,
+        "use_gpu": false
+    },
+    "random_seed": 42,
+    "training_interactions": 275666,
+    "users": 37203,
+    "products": 15870,
+    "factors": 64,
+    "training_time_seconds": 4.297733499988681,
+    "user_factors_shape": [
+        37203,
+        64
+    ],
+    "item_factors_shape": [
+        15870,
+        64
+    ]
+}

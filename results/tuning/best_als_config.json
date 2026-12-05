@@ -1,0 +1,7 @@
+{
+    "factors": 64,
+    "regularization": 0.05,
+    "alpha": 10,
+    "iterations": 30,
+    "use_gpu": false
+}

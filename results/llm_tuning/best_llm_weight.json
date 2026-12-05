@@ -1,0 +1,10 @@
+{
+    "stage": "validation",
+    "best_llm_weight": 0.5,
+    "selection_metric": "ndcg@10",
+    "selection_metric_value": 0.01671624545110112,
+    "validation_users": 4368,
+    "eligible_users": 356,
+    "candidate_recall@20": 0.04732374507241185,
+    "elapsed_seconds": 910.8414920999785
+}
